@@ -1,0 +1,17 @@
+{
+  "name": "east-ai-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "東部 AI 共創平台：工藝品與農食業者的 AI 產品開發工具",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}
